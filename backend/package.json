@@ -1,0 +1,20 @@
+{
+  "name": "luckybooster-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "seed:rewards": "node scripts/seedRewards.js",
+    "test:api": "node scripts/testApi.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "firebase-admin": "^12.0.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "axios": "^1.6.2",
+    "node-cron": "^3.0.3"
+  }
+}
+
